@@ -1,0 +1,1 @@
+// Write a C program to search all occurrences of a character in given string.
